@@ -10,6 +10,63 @@ Outwork any company.
 
 With 1 agent, you pick an idea. With 100 agents, you run a company.
 
+### Our products
+
+Open source, free on GitHub.
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%">
+<a href="https://github.com/aeonfun/aeon"><img src="products/diel.jpg" alt="Diel mark" width="120"></a><br>
+<a href="https://github.com/aeonfun/aeon"><b>Diel</b></a><br>
+<sub>The agent</sub><br>
+Multiply yourself.
+</td>
+<td align="center" valign="top" width="25%">
+<a href="https://github.com/aeonfun/soul.md"><img src="products/soul-md.jpg" alt="soul.md mark" width="120"></a><br>
+<a href="https://github.com/aeonfun/soul.md"><b>soul.md</b></a><br>
+<sub>Agent personality</sub><br>
+Build a personality for your agent.
+</td>
+<td align="center" valign="top" width="25%">
+<a href="https://github.com/aeonfun/opendia"><img src="products/opendia.jpg" alt="OpenDia mark" width="120"></a><br>
+<a href="https://github.com/aeonfun/opendia"><b>OpenDia</b></a><br>
+<sub>Browser control</sub><br>
+Connect your browser to AI models.
+</td>
+<td align="center" valign="top" width="25%">
+<a href="https://github.com/aeonfun/MiroShark"><img src="products/miroshark.jpg" alt="MiroShark mark" width="120"></a><br>
+<a href="https://github.com/aeonfun/MiroShark"><b>MiroShark</b></a><br>
+<sub>Swarm simulation</sub><br>
+Simulate anything with a swarm.
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%">
+<a href="https://github.com/aeonfun/allbox"><img src="products/allbox.jpg" alt="allbox mark" width="120"></a><br>
+<a href="https://github.com/aeonfun/allbox"><b>allbox</b></a><br>
+<sub>Cloud sandboxes</sub><br>
+Run code in any cloud sandbox.
+</td>
+<td align="center" valign="top" width="25%">
+<a href="https://github.com/aeonfun/x402aff"><img src="products/x402aff.jpg" alt="x402aff mark" width="120"></a><br>
+<a href="https://github.com/aeonfun/x402aff"><b>x402aff</b></a><br>
+<sub>Agent payments</sub><br>
+The affiliation layer for the agent economy.
+</td>
+<td align="center" valign="top" width="25%">
+<a href="https://github.com/aeonfun/minitor"><img src="products/minitor.jpg" alt="minitor mark" width="120"></a><br>
+<a href="https://github.com/aeonfun/minitor"><b>minitor</b></a><br>
+<sub>Internet dashboard</sub><br>
+Monitor the current thing.
+</td>
+<td align="center" valign="middle" width="25%">
+<a href="https://www.aeon.fun/products"><b>All products →</b></a><br>
+<sub>How each one works</sub>
+</td>
+</tr>
+</table>
+
 ### How Aeon multiplies you
 
 - **Plans the work.** Aeon plans the job as a task graph, where each task waits only for the ones it depends on.
