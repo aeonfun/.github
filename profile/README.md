@@ -85,8 +85,4 @@ We gave our swarm one job: keep open-source code safe. It finds bugs before atta
 - Every fee and product dollar Aeon earns ends up as buy pressure on $AEON: fees go to the treasury and back into buybacks.
 - Supply, treasury, fees and risk are published live: [www.aeon.fun/transparency](https://www.aeon.fun/transparency). Token Transparency Filing on [Blockworks](https://blockworks.com/token-transparency/filing/aeon).
 
-### Get started
-
-[Run now at www.aeon.fun/connect](https://www.aeon.fun/connect): sign in with GitHub, connect a model and pick your skills, all in the browser with no clone or terminal.
-
 Founded by [Aaron Elijah Mars](https://x.com/aaronjmars).
