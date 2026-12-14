@@ -17,8 +17,8 @@ Open source, free on GitHub.
 <table>
 <tr>
 <td align="center" valign="top" width="25%">
-<a href="https://github.com/aeonfun/aeon"><img src="products/diel.jpg" alt="Diel mark" width="120"></a><br>
-<a href="https://github.com/aeonfun/aeon"><b>Diel</b></a><br>
+<a href="https://github.com/aeonfun/diel-cloud"><img src="products/diel.jpg" alt="Diel mark" width="120"></a><br>
+<a href="https://github.com/aeonfun/diel-cloud"><b>Diel</b></a><br>
 <sub>The agent</sub><br>
 Multiply yourself.
 </td>
