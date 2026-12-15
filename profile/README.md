@@ -17,10 +17,10 @@ Open source, free on GitHub.
 <table>
 <tr>
 <td align="center" valign="top" width="25%">
-<a href="https://github.com/aeonfun/diel-cloud"><img src="products/diel.jpg" alt="Diel mark" width="120"></a><br>
-<a href="https://github.com/aeonfun/diel-cloud"><b>Diel</b></a><br>
+<a href="https://github.com/aeonfun/diel-cloud"><img src="products/diel.jpg" alt="Diel Cloud mark" width="120"></a><br>
+<a href="https://github.com/aeonfun/diel-cloud"><b>Diel Cloud</b></a><br>
 <sub>The agent</sub><br>
-Multiply yourself.
+AI agents that ship PRs, find bugs and write your reports, 24/7.
 </td>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/aeonfun/soul.md"><img src="products/soul-md.jpg" alt="soul.md mark" width="120"></a><br>
