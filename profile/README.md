@@ -23,6 +23,12 @@ Open source, free on GitHub.
 AI agents that ship PRs, find bugs and write your reports, 24/7.
 </td>
 <td align="center" valign="top" width="25%">
+<a href="https://github.com/aeonfun/diel"><img src="products/diel-local.jpg" alt="Diel mark" width="120"></a><br>
+<a href="https://github.com/aeonfun/diel"><b>Diel</b></a><br>
+<sub>Local runner</sub><br>
+One binary. Markdown skills. Git-backed memory.
+</td>
+<td align="center" valign="top" width="25%">
 <a href="https://github.com/aeonfun/soul.md"><img src="products/soul-md.jpg" alt="soul.md mark" width="120"></a><br>
 <a href="https://github.com/aeonfun/soul.md"><b>soul.md</b></a><br>
 <sub>Agent personality</sub><br>
@@ -34,14 +40,14 @@ Build a personality for your agent.
 <sub>Browser control</sub><br>
 Connect your browser to AI models.
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/aeonfun/MiroShark"><img src="products/miroshark.jpg" alt="MiroShark mark" width="120"></a><br>
 <a href="https://github.com/aeonfun/MiroShark"><b>MiroShark</b></a><br>
 <sub>Swarm simulation</sub><br>
 Simulate anything with a swarm.
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/aeonfun/allbox"><img src="products/allbox.jpg" alt="allbox mark" width="120"></a><br>
 <a href="https://github.com/aeonfun/allbox"><b>allbox</b></a><br>
@@ -60,12 +66,10 @@ The affiliation layer for the agent economy.
 <sub>Internet dashboard</sub><br>
 Monitor the current thing.
 </td>
-<td align="center" valign="middle" width="25%">
-<a href="https://www.aeon.fun/products"><b>All products →</b></a><br>
-<sub>How each one works</sub>
-</td>
 </tr>
 </table>
+
+<p align="center"><a href="https://www.aeon.fun/products"><b>All products →</b></a><br><sub>How each one works</sub></p>
 
 ### How Aeon multiplies you
 
