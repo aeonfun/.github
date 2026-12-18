@@ -26,7 +26,7 @@ AI agents that ship PRs, find bugs and write your reports, 24/7.
 <a href="https://github.com/aeonfun/diel"><img src="products/diel-local.jpg" alt="Diel mark" width="120"></a><br>
 <a href="https://github.com/aeonfun/diel"><b>Diel</b></a><br>
 <sub>Local runner</sub><br>
-One binary. Markdown skills. Git-backed memory.
+Your agent, your machine, your cloud. Always in sync, always yours.
 </td>
 <td align="center" valign="top" width="25%">
 <a href="https://github.com/aeonfun/soul.md"><img src="products/soul-md.jpg" alt="soul.md mark" width="120"></a><br>
